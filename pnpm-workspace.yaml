@@ -19,6 +19,10 @@ engineStrict: true
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
   - pnpm@12.24.0
+  - '@solid-primitives/clipboard@2.1.0'
+  - '@solidjs/signals@2.0.4'
+  - '@solidjs/web@2.0.4'
+  - solid-js@2.0.4
 
 overrides:
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
