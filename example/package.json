@@ -16,8 +16,8 @@
   "dependencies": {
     "@nodejs-password-generator/core": "workspace:*",
     "@solid-primitives/clipboard": "^2.1.0",
-    "@solidjs/web": "^2.0.5",
-    "solid-js": "^2.0.5",
+    "@solidjs/web": "^2.0.6",
+    "solid-js": "^2.0.6",
     "solidjs-use": "^2.3.0"
   },
   "devDependencies": {
@@ -26,7 +26,7 @@
     "@testing-library/jest-dom": "^8.0.0",
     "autoprefixer": "^10.7.1",
     "eslint-plugin-solid": "^0.20.1",
-    "jsdom": "^31.2.0",
+    "jsdom": "^31.3.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
