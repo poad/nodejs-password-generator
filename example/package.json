@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@nodejs-password-generator/core": "workspace:*",
-    "@solid-primitives/clipboard": "^2.1.0",
+    "@solid-primitives/clipboard": "^2.2.0",
     "@solidjs/web": "^2.0.6",
     "solid-js": "^2.0.6",
     "solidjs-use": "^2.3.0"
